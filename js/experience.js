@@ -162,8 +162,8 @@
         '<div class="card placeholder-card">' +
           '<div style="font-size:42px;margin-bottom:14px;">🌱</div>' +
           '<h2>经验征集中</h2>' +
-          '<p>高分同学的学习方法还没收进来。等大家写下自己的笔记方法、错题本怎么整理、考前怎么安排，再填进来。</p>' +
-          '<p style="color:var(--ink-soft);font-size:13px;">想分享的同学可以把经验发给宇涵，确认公开后就出现在这里。</p>' +
+          '<p>班级同学的高数经验还没收进来。等大家写下自己的笔记方法、错题本怎么整理、考前怎么安排，再填进来。</p>' +
+          '<p style="color:var(--ink-soft);font-size:13px;">想分享的同学填个表发给宇涵，整理后就出现在这里。</p>' +
           '<a class="btn btn-primary" href="index.html">回到首页</a>' +
         '</div>';
       return;
@@ -172,7 +172,7 @@
     if (els.navTag) els.navTag.hidden = true;
     els.app.innerHTML = '' +
       '<div class="section-head" style="margin-top:8px;">' +
-        '<div><h2>高分同学经验</h2><p>真实的方法，比"多刷题"有用。共 ' + DATA.length + ' 篇。</p></div>' +
+        '<div><h2>班级同学经验</h2><p>真实的方法，比"多刷题"有用。共 ' + DATA.length + ' 篇。</p></div>' +
       '</div>' +
       '<div class="mode-switch" id="experience-tags" style="margin-bottom:20px;display:inline-flex;"></div>' +
       '<div class="card-grid" id="experience-list"></div>';
