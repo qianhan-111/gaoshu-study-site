@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>经验分享 · 镇宇1班 · 高数学习站</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
 </head>
 <body>
   <header class="site-header">
@@ -16,19 +17,24 @@
       <nav class="site-nav">
         <a href="index.html">首页</a>
         <a href="questions.html">题库</a>
-        <a href="experience.html">经验<span class="nav-tag">征集中</span></a>
+        <a href="experience.html">经验<span class="nav-tag" id="experience-nav-tag">征集中</span></a>
         <a href="about.html">关于</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <div class="card placeholder-card">
-      <div style="font-size:42px;margin-bottom:14px;">🌱</div>
-      <h2>经验征集中</h2>
-      <p>高分同学的学习方法还没有收进来。页面和数据位已经留好，等大家写下自己的笔记方法、错题本怎么整理、考前怎么安排，再填进来。</p>
-      <p style="color:var(--ink-soft);font-size:13px;">这个模块会在后续版本开放。如果你有想分享的经验，可以先发给宇涵。</p>
-      <a class="btn btn-primary" href="index.html">回到首页</a>
+    <div id="experience-app"></div>
+
+    <div class="practice-modal" id="experience-modal" hidden>
+      <div class="practice-backdrop" data-close-experience></div>
+      <div class="practice-panel">
+        <div class="practice-panel-head">
+          <strong id="experience-modal-title">经验</strong>
+          <button class="btn btn-ghost" id="experience-modal-close" type="button">关闭</button>
+        </div>
+        <div id="experience-modal-body"></div>
+      </div>
     </div>
   </main>
 
@@ -36,6 +42,11 @@
     内容来源：<a href="https://82.157.137.114:5174/" target="_blank" rel="noopener noreferrer">天大课程资源</a> · 镇宇1班 · 高数学习站
   </footer>
 
+  <script src="data/experiences.js"></script>
+  <script src="vendor/marked/marked.min.js"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/auto-render.min.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/experience.js"></script>
 </body>
 </html>
