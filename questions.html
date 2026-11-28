@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>题库 · 镇宇1班 · 高数学习站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">高</span>
+        <span>镇宇1班 · 高数学习站<small>CALCULUS STUDY</small></span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="questions.html">题库</a>
+        <a href="experience.html">经验<span class="nav-tag">征集中</span></a>
+        <a href="about.html">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-head" style="margin-top:8px;">
+      <div>
+        <h2>微积分题库 · 319 题</h2>
+        <p>先看题自己想，再点开答案。题目来自「天大课程资源」微积分 I（S106）。</p>
+      </div>
+    </div>
+
+    <div class="source-note">
+      题目来源：<a href="https://82.157.137.114:5174/course/S106" target="_blank" rel="noopener noreferrer">天大课程资源 · 微积分 I（S106）</a> · 取用日期 2026-11-28 · 教材页码随题目标注。
+    </div>
+
+    <section class="filter-bar">
+      <div class="filter-row">
+        <div class="field">
+          <label for="filter-chapter">章节</label>
+          <select id="filter-chapter"><option value="">全部章节</option></select>
+        </div>
+        <div class="field">
+          <label for="filter-section">小节</label>
+          <select id="filter-section"><option value="">全部小节</option></select>
+        </div>
+        <div class="field">
+          <label for="filter-difficulty">难度</label>
+          <select id="filter-difficulty"><option value="">全部难度</option></select>
+        </div>
+        <div class="field">
+          <label for="filter-point">知识点</label>
+          <select id="filter-point"><option value="">全部知识点</option></select>
+        </div>
+        <div class="field field-search">
+          <label for="filter-search">搜索题干 / 知识点</label>
+          <input id="filter-search" type="search" placeholder="比如：洛必达、单调、换元…">
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-ghost" id="btn-reset" type="button">重置</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice-bar">
+      <div class="practice-actions">
+        <button class="btn btn-ghost" id="btn-random" type="button">🎲 随机刷题</button>
+        <button class="btn btn-ghost" id="btn-daily" type="button">📅 每日一题</button>
+      </div>
+      <div class="mode-switch" id="mode-switch">
+        <button class="mode-btn active" data-mode="all" type="button">全部</button>
+        <button class="mode-btn" data-mode="fav" type="button">☆ 收藏 <span id="fav-count">0</span></button>
+        <button class="mode-btn" data-mode="wrong" type="button">⚑ 错题 <span id="wrong-count">0</span></button>
+      </div>
+    </section>
+
+    <div class="result-bar">
+      <span id="result-count">正在加载题目…</span>
+      <span>共 319 题</span>
+    </div>
+
+    <section class="question-list" id="question-list"></section>
+
+    <div style="text-align:center;margin-top:24px;">
+      <button class="btn btn-primary" id="btn-load-more" type="button" hidden>加载更多题目</button>
+    </div>
+
+    <div class="practice-modal" id="practice-modal" hidden>
+      <div class="practice-backdrop" data-close-practice></div>
+      <div class="practice-panel">
+        <div class="practice-panel-head">
+          <strong id="practice-title">随机刷题</strong>
+          <button class="btn btn-ghost" id="btn-practice-close" type="button">关闭</button>
+        </div>
+        <div id="practice-card"></div>
+        <div style="text-align:center;margin-top:16px;">
+          <button class="btn btn-primary" id="btn-practice-next" type="button">换一题</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    内容来源：<a href="https://82.157.137.114:5174/" target="_blank" rel="noopener noreferrer">天大课程资源</a> · 镇宇1班 · 高数学习站
+  </footer>
+
+  <script src="data/questions.js"></script>
+  <script src="vendor/marked/marked.min.js"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/auto-render.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/questions.js"></script>
+</body>
+</html>
