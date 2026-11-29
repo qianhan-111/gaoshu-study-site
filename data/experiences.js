@@ -58,7 +58,7 @@ window.EXPERIENCE_DATA = [
   },
   {
     id: 'exp-004',
-    author: '博宇',
+    author: '匿名同学',
     highlight: '',
     title: '课前先自学，课上挑着听',
     summary: '提前自学下节课内容，上课选择性听讲；用 AI 给一份个性化方案，专攻薄弱点。',
